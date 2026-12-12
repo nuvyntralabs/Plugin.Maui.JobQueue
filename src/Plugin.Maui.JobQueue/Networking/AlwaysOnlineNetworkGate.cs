@@ -1,7 +1,7 @@
 namespace Plugin.Maui.JobQueue;
 
 /// <summary>
-/// Treats the device as always online. Used by tests and <c>net10.0</c> hosts.
+/// Treats the device as always online. Used by tests and <c>net11.0</c> hosts.
 /// </summary>
 public sealed class AlwaysOnlineNetworkGate : INetworkGate
 {
